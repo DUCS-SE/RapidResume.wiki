@@ -2,7 +2,8 @@
 ## Business Goals
 ID | Business Goal | Description
 --- | --- | ---
-Bus-place | Place | Place
+Bus-Rev | Generate revenue through advertisements | Non-Intrusive advertisements, like banner ads along the bottom of the extension, will be used to generate revenue for DUCS
+Bus-Mkt | Create a market among job applicants for Rapid Resume | Through minimal advertisements, mostly focusing on word of mouth and social media usage, grow a market for Rapid Resume among job applicants of all levels and experience.
 
 ## Business Risks
 ID | Business Risk | Description
