@@ -57,3 +57,5 @@ Tutorial | Have worked through tutorials on the technology or have used the tech
 Small Scale | Have completed a project for a class using the technology or completed a small program on your own to learn the technology.
 Moderate | Have used the technology in more that one class or have used in some job.
 Extensive | Have used the technology extensively on a job.
+## Effort Estimate
+Screen/Report | Complexity | Obj Points | Notes
