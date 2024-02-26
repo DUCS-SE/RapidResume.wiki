@@ -32,7 +32,7 @@ Interact Easily | As a job applicant, I want to be able to easily interact with 
 ## Use Case Diagram
 The following diagram provides a graphical depiction of the ODHkr App requirement model. Functional requirements are represented using a white background, non-functional requirements are represented using a purple background, and security requirements are represented using a golden background.
 
-![image](https://github.com/DUCS-SE/RapidResume/assets/98046194/03705bcc-eb9f-4b1f-bce5-7d3103eb1d66)
+![](file:///home/tsloan/Downloads/rapid_resume.png)
 
 ## Technology Plan
 Technology | Experience Rating
