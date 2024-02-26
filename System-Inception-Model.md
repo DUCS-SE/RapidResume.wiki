@@ -12,3 +12,5 @@ The System Inception Model provides a high level view of the Rapid Resume Plugin
 * * Nominal Effort Calculation
 * * Effort Estimate
 * Initial Architecture
+
+## Requirements Model
