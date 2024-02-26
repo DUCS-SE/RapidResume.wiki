@@ -59,3 +59,4 @@ Moderate | Have used the technology in more that one class or have used in some 
 Extensive | Have used the technology extensively on a job.
 ## Effort Estimate
 Screen/Report | Complexity | Obj Points | Notes
+--- | --- | --- | ---
