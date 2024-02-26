@@ -1,7 +1,7 @@
-# ODHkr - System Inception Model
-The System Inception Model provides a high level view of the Ozarks Day Hiker System. The model encompasses the initial requirements model, risk analysis, technology plan, security assessment, and architecture for the system.
+# Rapid Resume - System Inception Model
+The System Inception Model provides a high level view of the Rapid Resume Plugin. The model encompasses the initial requirements model, risk analysis, technology plan, security assessment, and architecture for the system.
 
-### ODHkr - System Inception Model
+### Rapid Resume - System Inception Model
 * Requirements Model
 * * Product Users
 * * Backlog
