@@ -49,7 +49,7 @@ Google Analytics 4 | Moderate
 Google Tag Manager | Moderate
 Google Ads | Tutorial
 
-## Experience Rating Scale
+### Experience Rating Scale
 Rating Value | Description
 --- | --- 
 None | No experience using the technology.
@@ -57,6 +57,10 @@ Tutorial | Have worked through tutorials on the technology or have used the tech
 Small Scale | Have completed a project for a class using the technology or completed a small program on your own to learn the technology.
 Moderate | Have used the technology in more that one class or have used in some job.
 Extensive | Have used the technology extensively on a job.
+
+## Risk Analysis
+The Risk analysis that follows is based upon the analysis on the following page.
+
 ## Effort Estimate
 Screen/Report | Complexity | Obj Points | Notes
 --- | --- | --- | ---
