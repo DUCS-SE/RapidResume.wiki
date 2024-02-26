@@ -5,9 +5,3 @@ Applications for jobs usually have an autofill feature. This feature is prone to
 ## Table of Contents
 * System Inception
 * Updated System Inception
-* Sprint 1
-* * Sprint 1 Inception
-* * Sprint 1 Elaboration
-* * Sprint 1 Construction
-* Sprint 2
-* Sprint 3
