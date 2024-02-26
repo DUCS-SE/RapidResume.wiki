@@ -33,3 +33,26 @@ Interact Easily | As a job applicant, I want to be able to easily interact with 
 The following diagram provides a graphical depiction of the ODHkr App requirement model. Functional requirements are represented using a white background, non-functional requirements are represented using a purple background, and security requirements are represented using a golden background.
 
 ![image](https://github.com/DUCS-SE/RapidResume/assets/98046194/03705bcc-eb9f-4b1f-bce5-7d3103eb1d66)
+
+## Technology Plan
+Technology | Experience Rating
+--- | --- 
+**_Web Development_**
+HTML/CSS/JavaScript | Extensive
+React | Small Scale
+Bootstrap | Small Scale
+Webpack | None
+Parcel | None
+**_Ads and Hosting_**
+Chrome Developer Dashboard | None
+Google Analytics 4 | Moderate
+Google Tag Manager | Moderate
+Google Ads | Tutorial
+
+## Experience Rating Scale
+Rating Value | Description
+None | No experience using the technology.
+Tutorial | Have worked through tutorials on the technology or have used the technology in a class
+Small Scale | Have completed a project for a class using the technology or completed a small program on your own to learn the technology.
+Moderate | Have used the technology in more that one class or have used in some job.
+Extensive | Have used the technology extensively on a job.
