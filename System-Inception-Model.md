@@ -27,3 +27,7 @@ Multiple Resume | As a job applicant, I want to store multiple resume versions s
 Quick Fill | As a job applicant, I want to enter my information quickly in the required fields so that I can reduce the time spent on each application.
 Auto fill | As a job applicant, I want my information to auto fill so that I can reduce the time spent on each application.
 Switch Formats | As a job applicant, I want there to be a couple different ways to format my resume objects so that I can choose a layout that caters to the platform I am applying to.
+Interact Easily | As a job applicant, I want to be able to easily interact with the platform so that I can focus on applying for jobs and not on using an application.
+
+## Use Case Diagram
+The following diagram provides a graphical depiction of the ODHkr App requirement model. Functional requirements are represented using a white background, non-functional requirements are represented using a purple background, and security requirements are represented using a golden background.
