@@ -4,4 +4,3 @@ Applications for jobs usually have an autofill feature. This feature is prone to
 
 ## Table of Contents
 * System Inception
-* Updated System Inception
