@@ -14,3 +14,16 @@ The System Inception Model provides a high level view of the Rapid Resume Plugin
 * Initial Architecture
 
 ## Requirements Model
+User | Description
+--- | --- 
+Job Applicants | An applicant is a person who uses the extension to apply for jobs.
+
+## Backlog
+Label | User Story
+--- | --- 
+Upload Resume | As a job applicant, I want to upload my resume so that it is convenient to access when applying for jobs.
+Store Personal Data Safely | As a job applicant, I want to upload my resume to a local location so that my personal information is not taken by a company.
+Multiple Resume | As a job applicant, I want to store multiple resume versions so I can easily apply for multiple types of jobs.
+Quick Fill | As a job applicant, I want to enter my information quickly in the required fields so that I can reduce the time spent on each application.
+Auto fill | As a job applicant, I want my information to auto fill so that I can reduce the time spent on each application.
+Switch Formats | As a job applicant, I want there to be a couple different ways to format my resume objects so that I can choose a layout that caters to the platform I am applying to.
