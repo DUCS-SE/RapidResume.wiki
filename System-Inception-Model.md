@@ -59,7 +59,7 @@ Moderate | Have used the technology in more that one class or have used in some 
 Extensive | Have used the technology extensively on a job.
 
 ## Risk Analysis
-The Risk analysis that follows is based upon the analysis on the following page.
+The Risk analysis that follows is based upon the analysis on the following page. [Risk Analysis Worksheet](https://github.com/DUCS-SE/RapidResume/wiki/Risk-Analysis-Worksheet)
 
 ## Effort Estimate
 Screen/Report | Complexity | Obj Points | Notes
