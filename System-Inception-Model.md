@@ -51,6 +51,7 @@ Google Ads | Tutorial
 
 ## Experience Rating Scale
 Rating Value | Description
+--- | --- 
 None | No experience using the technology.
 Tutorial | Have worked through tutorials on the technology or have used the technology in a class
 Small Scale | Have completed a project for a class using the technology or completed a small program on your own to learn the technology.
