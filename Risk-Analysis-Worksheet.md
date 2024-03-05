@@ -86,6 +86,12 @@ Improve the reputation of DUCS | The extension does not get approved by Chrome W
 | | | Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
 
 ## Technical Risk Severity
-ID | Technical Risk | BusGoal | BusGoal | BusGoal
---- | --- | --- | --- | ---
-Bus-place | Place | Place | Place | Place
+ID | Technical Risk | Bus-Rev | Bus-Mkt | Bus-Val | Bus-Rep
+--- | --- | --- | --- | --- | ---
+Tech-R-1 | Limited experience developing Chrome Extension | - | M | H | H |
+Tech-R-2 | No experience making PDF viewable through HTML | - | - | H | H |
+Tech-R-3 | No experience writing parsing algorithms | - | - | H | H |
+Tech-R-4 | Inadequate testing does not cover requirements | - | - | H | H |
+Tech-R-5 | Time for developers to work on project due to academic demands | M | L | H | H |
+Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel) | M | L | H | H |
+Tech-R-7 | Limited experience with Google Ads and no experience with implementing into a Chrome Extension | M | - | - | - |
