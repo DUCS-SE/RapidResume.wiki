@@ -61,6 +61,36 @@ Extensive | Have used the technology extensively on a job.
 ## Risk Analysis
 The Risk analysis that follows is based upon the analysis on the following page. [Risk Analysis Worksheet](https://github.com/DUCS-SE/RapidResume/wiki/Risk-Analysis-Worksheet)
 
+### Technical Risk Severity
+ID | Technical Risk | Bus-Rev | Bus-Mkt | Bus-Val | Bus-Rep
+--- | --- | --- | --- | --- | ---
+Tech-R-1 | Limited experience developing Chrome Extension | - | M | H | H |
+Tech-R-2 | No experience making PDF viewable through HTML | - | - | H | H |
+Tech-R-3 | No experience writing parsing algorithms | - | - | H | H |
+Tech-R-4 | Inadequate testing does not cover requirements | - | - | H | H |
+Tech-R-5 | Time for developers to work on project due to academic demands | M | L | H | H |
+Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel) | M | L | H | H |
+Tech-R-7 | Limited experience with Google Ads and no experience with implementing into a Chrome Extension | M | - | - | - |
+
+### Business Goals
+ID | Business Goal | Description
+--- | --- | ---
+Bus-Rev | Generate revenue through advertisements | Non-intrusive advertisements, like banner ads along the bottom of the extension, will be used to generate revenue for DUCS
+Bus-Mkt | Create a market among job applicants for Rapid Resume | Through minimal advertisements, mostly focusing on word of mouth and social media usage, grow a market for Rapid Resume among job applicants of all levels and experience. It should also work across different cultures and countries by having a large number of translations. The actual text of the program is minimal, so few words would actually have to be translated while reaching a drastically larger audience.
+Bus-Val | Create a tool that job applicants will value in their application process | Create a product that achieves the goal of providing value for its users by increasing efficiency and being user friendly
+Bus-Rep | Improve the reputation of DUCS | Create a valuable tool that will demonstrate commitment to quality in order to improve the reputation of DUCS
+
+### Risk Mitigation Plan
+ID | Risk | Mitigation
+--- | --- | ---
+Tech-R-1 | Limited experience developing Chrome Extension | Schedule for and work through online tutorials
+Tech-R-2 | No experience making PDF viewable through HTML | Search for tutorials on viewing PDFs through HTML
+Tech-R-3 | No experience writing parsing algorithms | Schedule for and work through online tutorials
+Tech-R-4 | Inadequate testing does not cover requirements | Utilize automated testing tools. Make testing a priority
+Tech-R-5 | Time for developers to work on project due to academic demands | Allocate specific times to meet and work on the project. Delegate work according to team members' skills
+Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel) | Schedule for and work through online tutorials
+Tech-R-7 | Limited experience with Google Ads and no experience with implementing into a Chrome Extension | Schedule for and work through online tutorials
+
 ## Effort Estimate
 Screen/Report | Complexity | Obj Points | Notes
 --- | --- | --- | ---
