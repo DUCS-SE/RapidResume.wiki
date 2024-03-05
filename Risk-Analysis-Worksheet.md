@@ -76,15 +76,14 @@ Improve the reputation of DUCS | The extension does not get approved by Chrome W
 | | | Tech-R-3 | No experience writing parsing algorithms
 | | | Tech-R-5 | Time for developers to work on project due to academic demands
 | | | Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
-| | The extension has poor translations to other languages | 
-| | The extension doesn't work effectively | 
-
-Tech-R-1 | Limited experience developing Chrome Extension
-Tech-R-2 | No experience making PDF viewable through HTML
-Tech-R-3 | No experience writing parsing algorithms
-Tech-R-4 | Inadequate testing does not cover requirements
-Tech-R-5 | Time for developers to work on project due to academic demands
-Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
+| | The extension has poor translations to other languages | Tech-R-3 | No experience writing parsing algorithms
+| | | Tech-R-5 | Time for developers to work on project due to academic demands
+| | The extension doesn't work effectively | Tech-R-1 | Limited experience developing Chrome Extension
+| | | Tech-R-2 | No experience making PDF viewable through HTML
+| | | Tech-R-3 | No experience writing parsing algorithms
+| | | Tech-R-4 | Inadequate testing does not cover requirements
+| | | Tech-R-5 | Time for developers to work on project due to academic demands
+| | | Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
 
 ## Technical Risk Severity
 ID | Technical Risk | BusGoal | BusGoal | BusGoal
