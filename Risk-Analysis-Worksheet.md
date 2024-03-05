@@ -15,20 +15,41 @@ Bus-R-2 | The extension doesn't work across OSes or Browsers | Having the extens
 Bus-R-3 | The extension has poor translations to other languages | As the extension has minimal text, we want to it to be easily usable by people in many countries which drastically increased the market for minimal effort. Failing to do this or having a bad translation would hurt the market and thereby the revenue, and reduce the reputation of DUCS as a company that fails to support international audiences.
 Bus-R-4 | The extension doesn't pass the tests that lets it have ads | Ad revenue will allow the extension to generate revenue. If ads are not allowed to be placed, our revenue goal is highly threatened and we would have to look at alternative services of generating revenue.
 
+## Severity Legend
+Code | Meaning
+--- | ---
+VH | Very High
+H | High
+M | Moderate
+L | Low
+VL | Very Low
+
 ## Business Risk Ratings
 ID | Business Risk | Likelihood | Impact | Severity
 --- | --- | --- | --- | ---
-Bus-place | Place | Place | Place | Place
+Bus-R-1 | The extension does not get approved by Chrome Web Store | VL | VH | L
+Bus-R-2 | The extension doesn't work across OSes or Browsers | L | M | L
+Bus-R-3 | The extension has poor translations to other languages | M | M | M
+Bus-R-4 | The extension doesn't pass the tests that lets it have ads | L | VH | M
 
 ## Technical Risks
 ID | Technical Risk | Likelihood
 --- | --- | ---
-Bus-place | Place | Place
+Tech-R-1 | Limited experience developing Chrome Extension | VH
+Tech-R-2 | No experience making PDF viewable through html | VH
+Tech-R-3 | No experience writing resume parsing algorithms | VH
+Tech-R-4 | Inadequate testing does not cover requirements | M
+Tech-R-5 | Time for developers to work on project due to academic demands | VH
+Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel) | M
+Tech-R-7 | Limited experience with Google Ads and no experience with implementing into a Chrome Extension | VH
 
 ## Technical Risk Related to Business Goals
 Business Goal | Business Risk | ID | Technical Risk
 --- | --- | --- | ---
-Bus-place | Place | Place | Place
+Generate revenue through advertisements | The extension doesn't pass the tests that lets it have ads | Tech-R-5 | Time for developers to work on project due to academic demands
+| | | Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
+| | | Tech-R-7 | Limited experience with Google Ads and no experience with implementing into a Chrome Extension
+Create a market among job applicants for Rapid Resume | | |
 
 ## Technical Risk Severity
 ID | Technical Risk | BusGoal | BusGoal | BusGoal
