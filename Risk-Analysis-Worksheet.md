@@ -31,13 +31,14 @@ Bus-R-1 | The extension does not get approved by Chrome Web Store | VL | VH | L
 Bus-R-2 | The extension doesn't work across OSes or Browsers | L | M | L
 Bus-R-3 | The extension has poor translations to other languages | M | M | M
 Bus-R-4 | The extension doesn't pass the tests that lets it have ads | L | VH | M
+Bus-R-5 | The extension doesn't work effectively | M | VH | H
 
 ## Technical Risks
 ID | Technical Risk | Likelihood
 --- | --- | ---
 Tech-R-1 | Limited experience developing Chrome Extension | VH
 Tech-R-2 | No experience making PDF viewable through HTML | VH
-Tech-R-3 | No experience writing resume parsing algorithms | VH
+Tech-R-3 | No experience writing parsing algorithms | VH
 Tech-R-4 | Inadequate testing does not cover requirements | M
 Tech-R-5 | Time for developers to work on project due to academic demands | VH
 Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel) | M
@@ -56,6 +57,34 @@ Create a market among job applicants for Rapid Resume | The extension does not g
 | | | Tech-R-5 | Time for developers to work on project due to academic demands
 | | | Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
 | | The extension has poor translations to other languages | Tech-R-1 | Limited experience developing Chrome Extension
+Create a tool that job applicants will value in their application process | The extension doesn't work across OSes or Browsers | Tech-R-1 | Limited experience developing Chrome Extension
+| | | Tech-R-3 | No experience writing parsing algorithms
+| | | Tech-R-4 | Inadequate testing does not cover requirements
+| | | Tech-R-5 | Time for developers to work on project due to academic demands
+| | | Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
+| | The extension doesn't work effectively | Tech-R-1 | Limited experience developing Chrome Extension
+| | | Tech-R-2 | No experience making PDF viewable through HTML
+| | | Tech-R-3 | No experience writing parsing algorithms
+| | | Tech-R-4 | Inadequate testing does not cover requirements
+| | | Tech-R-5 | Time for developers to work on project due to academic demands
+| | | Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
+Improve the reputation of DUCS | The extension does not get approved by Chrome Web Store | Tech-R-1 | Limited experience developing Chrome Extension
+| | | Tech-R-5 | Time for developers to work on project due to academic demands
+| | | Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
+| | The extension doesn't work across OSes or Browsers | Tech-R-1 | Limited experience developing Chrome Extension
+| | | Tech-R-2 | No experience making PDF viewable through HTML
+| | | Tech-R-3 | No experience writing parsing algorithms
+| | | Tech-R-5 | Time for developers to work on project due to academic demands
+| | | Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
+| | The extension has poor translations to other languages | 
+| | The extension doesn't work effectively | 
+
+Tech-R-1 | Limited experience developing Chrome Extension
+Tech-R-2 | No experience making PDF viewable through HTML
+Tech-R-3 | No experience writing parsing algorithms
+Tech-R-4 | Inadequate testing does not cover requirements
+Tech-R-5 | Time for developers to work on project due to academic demands
+Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel)
 
 ## Technical Risk Severity
 ID | Technical Risk | BusGoal | BusGoal | BusGoal
