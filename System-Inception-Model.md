@@ -87,7 +87,7 @@ Tech-R-1 | Limited experience developing Chrome Extension | Schedule for and wor
 Tech-R-2 | No experience making PDF viewable through HTML | Search for tutorials on viewing PDFs through HTML
 Tech-R-3 | No experience writing parsing algorithms | Schedule for and work through online tutorials
 Tech-R-4 | Inadequate testing does not cover requirements | Utilize automated testing tools. Make testing a priority
-Tech-R-5 | Time for developers to work on project due to academic demands | Allocate specific times to meet and work on the project. Delegate work according to team members' skills
+Tech-R-5 | Time for developers to work on project due to academic demands | Allocate specific times to meet and work on the project. Delegate work according to team members' skills. Prioritize features to cut them down to an achievable list
 Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, Parcel) | Schedule for and work through online tutorials
 Tech-R-7 | Limited experience with Google Ads and no experience with implementing into a Chrome Extension | Schedule for and work through online tutorials
 
