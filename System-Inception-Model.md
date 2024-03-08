@@ -92,5 +92,16 @@ Tech-R-6 | Tools needed to develop an extension unfamiliar (Bootstrap, Webpack, 
 Tech-R-7 | Limited experience with Google Ads and no experience with implementing into a Chrome Extension | Schedule for and work through online tutorials
 
 ## Effort Estimate
+### Nominal Effort Estimate
 Screen/Report | Complexity | Obj Points | Notes
 --- | --- | --- | ---
+PDF viewer | Medium | 5 | Screen will be constructed by viewing resume with clickable components to copy
+Object viewer | Simple | 1 | Screen will be constructed by showing object hierarchy with clickable leaf nodes to copy
+Edit/tag viewer | Medium | 7 | Screen  will be constructed by showing resume with ability to highlight and save as object. Then can organize hierarchy
+**Screens** | | 13 | 
+Choose doc/profile | Simple | 2 | Select doc/profile from user own file system and save to program
+Drop down field options | Hard | 20 | Parse the page content and recognize fields as different categories. Recommend fill categories from resume and objects
+**Smaller widgets** | | 22 | 
+Autofill | Hard | 20 | Parse the page content and recognize fields as different categories. Automatically fill categories from resume and objects
+**Functions** | | 20 | 
+## Effort Estimate
