@@ -98,11 +98,11 @@ Screen/Report | Complexity | Obj Points | Notes
 PDF viewer | Medium | 5 | Screen will be constructed by viewing resume with clickable components to copy
 Object viewer | Simple | 1 | Screen will be constructed by showing object hierarchy with clickable leaf nodes to copy
 Edit/tag viewer | Medium | 7 | Screen  will be constructed by showing resume with ability to highlight and save as object. Then can organize hierarchy
-**Screens** | | 13 | 
+**Screens** | | **13** | 
 Choose doc/profile | Simple | 2 | Select doc/profile from user own file system and save to program
 Drop down field options | Hard | 20 | Parse the page content and recognize fields as different categories. Recommend fill categories from resume and objects
-**Smaller widgets** | | 22 | 
+**Smaller widgets** | | **22** | 
 Autofill | Hard | 20 | Parse the page content and recognize fields as different categories. Automatically fill categories from resume and objects
-**Functions** | | 20 | 
-**_Total Object Points_** | | 55 | Total object points for the project
+**Functions** | | **20** | 
+**_Total Object Points_** | | _**55**_ | _**Total object points for the project**_
 ## Effort Estimate
