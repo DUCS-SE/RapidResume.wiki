@@ -108,12 +108,14 @@ Autofill | Hard | 20 | Parse the page content and recognize fields as different 
 ## Effort Estimate
 Assumptions
 * Productivity (PROD)
-* * PROD estimate is 
-* * Justification: 
-* No code reuse is anticipated so Adjusted Effort = Nominal Effort (NOP) = 
+* * PROD estimate is 7
+* * Justification: As we are students and unfamiliar with the process of actually coding a software, we estimate our productivity to be on the lower end as we anticipate increased learning curves in accordance with our experience
+* No code reuse is anticipated so Adjusted Effort = Nominal Effort (NOP) = 55
 * Effort estimate in person months (PM)
-* * Effort(PM) = 
+* * Effort(PM) = 55/7 = 7.85 person months
 * Effort in calendar schedule
-* * Person @ x hours per week
-* * x hours per month on the project
-* * x months
+* * Max @ 2 hours per week
+* * Taylor @ 5 hours per week
+* * Ben @ 2 hours per week
+* * 36 hours (9*4) per month on the project
+* * 30.5 months - (140 hours per person month * 7.85 person months)/ 36 hours per month
