@@ -120,4 +120,5 @@ Assumptions
 * * 36 hours (9*4) per month on the project
 * * 30.5 months - (140 hours per person month * 7.85 person months) / 36 hours per month
 
+## Initial Architecture
 ![](assets/rapid_resume_2.png)
