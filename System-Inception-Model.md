@@ -104,4 +104,5 @@ Drop down field options | Hard | 20 | Parse the page content and recognize field
 **Smaller widgets** | | 22 | 
 Autofill | Hard | 20 | Parse the page content and recognize fields as different categories. Automatically fill categories from resume and objects
 **Functions** | | 20 | 
+**_Total Object Points_** | | 55 | Total object points for the project
 ## Effort Estimate
