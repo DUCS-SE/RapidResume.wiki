@@ -106,3 +106,14 @@ Autofill | Hard | 20 | Parse the page content and recognize fields as different 
 **Functions** | | **20** | 
 **_Total Object Points_** | | _**55**_ | _**Total object points for the project**_
 ## Effort Estimate
+Assumptions
+* Productivity (PROD)
+* * PROD estimate is 
+* * Justification: 
+* No code reuse is anticipated so Adjusted Effort = Nominal Effort (NOP) = 
+* Effort estimate in person months (PM)
+* * Effort(PM) = 
+* Effort in calendar schedule
+* * Person @ x hours per week
+* * x hours per month on the project
+* * x months
