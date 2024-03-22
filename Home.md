@@ -4,6 +4,6 @@ Applications for jobs usually have an autofill feature. This feature is prone to
 
 ## Table of Contents
 * [System Inception Model](https://github.com/DUCS-SE/RapidResume/wiki/System-Inception-Model)
-* [System Inception Model](https://github.com/DUCS-SE/RapidResume/wiki/Updated-System-Inception-Model)
+* [Updated System Inception Model](https://github.com/DUCS-SE/RapidResume/wiki/Updated-System-Inception-Model)
 
 ## Backlog
