@@ -28,7 +28,7 @@ Multiple Resume | As a job applicant, I want to store multiple resume versions s
 Switch Formats | As a job applicant, I want there to be a couple different ways to format my resume objects so that I can choose a layout that caters to the platform I am applying to.
 Interact Easily | As a job applicant, I want to be able to easily interact with the platform so that I can focus on applying for jobs and not on using an application.
 Manual Parsing | As a job applicant, I want to be able to manually parse my resume so the automated system doesn't mess it up.
-Edit Resume | As a job applicant, I want to edit the contents of my resumes as I use the Chrome extension to better tailor my resumes.
+Edit Page | As a job applicant, I want a window where I can edit my resume, upload a new one, and parse my resume all in one place.
 
 ## Use Case Diagram
 The following diagram provides a graphical depiction of the ODHkr App requirement model. Functional requirements are represented using a white background, non-functional requirements are represented using a purple background, and security requirements are represented using a golden background.
