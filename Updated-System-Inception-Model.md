@@ -122,4 +122,4 @@ Assumptions
 * * 30.5 months - (140 hours per person month * 7.85 person months) / 36 hours per month
 
 ## Initial Architecture
-![](assets/rapid_resume_2.png)
+![](assets/rapid_resume_initial_architecture.png)
