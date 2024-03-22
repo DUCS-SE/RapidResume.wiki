@@ -23,11 +23,12 @@ Label | User Story
 --- | --- 
 Upload Resume | As a job applicant, I want to upload my resume so that it is convenient to access when applying for jobs.
 Store Personal Data Safely | As a job applicant, I want to upload my resume to a local location so that my personal information is not taken by a company.
+View Resume | As a job applicant, I want to be able to view all the versions of all of my resumes in the way that works best for me.
 Multiple Resume | As a job applicant, I want to store multiple resume versions so I can easily apply for multiple types of jobs.
-Quick Fill | As a job applicant, I want to enter my information quickly in the required fields so that I can reduce the time spent on each application.
-Auto fill | As a job applicant, I want my information to auto fill so that I can reduce the time spent on each application.
 Switch Formats | As a job applicant, I want there to be a couple different ways to format my resume objects so that I can choose a layout that caters to the platform I am applying to.
 Interact Easily | As a job applicant, I want to be able to easily interact with the platform so that I can focus on applying for jobs and not on using an application.
+Manual Parsing | As a job applicant, I want to be able to manually parse my resume so the automated system doesn't mess it up.
+Edit Resume | As a job applicant, I want to edit the contents of my resumes as I use the Chrome extension to better tailor my resumes.
 
 ## Use Case Diagram
 The following diagram provides a graphical depiction of the ODHkr App requirement model. Functional requirements are represented using a white background, non-functional requirements are represented using a purple background, and security requirements are represented using a golden background.
