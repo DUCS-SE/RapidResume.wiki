@@ -33,7 +33,7 @@ Edit Resume | As a job applicant, I want to edit the contents of my resumes as I
 ## Use Case Diagram
 The following diagram provides a graphical depiction of the ODHkr App requirement model. Functional requirements are represented using a white background, non-functional requirements are represented using a purple background, and security requirements are represented using a golden background.
 
-![](assets/rapid_resume.png)
+![](assets/rapid_resume_use_case_diagram.png)
 
 ## Technology Plan
 Technology | Experience Rating
