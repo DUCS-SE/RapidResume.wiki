@@ -2,18 +2,20 @@
 The System Inception Model provides a high level view of the Rapid Resume Plugin. The model encompasses the initial requirements model, risk analysis, technology plan, security assessment, and architecture for the system.
 
 ### Rapid Resume - System Inception Model
-* Requirements Model
-* * Product Users
-* * Backlog
-* * Use Case Diagram
-* Technology Plan
-* Risk Analysis
-* Effort Estimate
-* * Nominal Effort Calculation
-* * Effort Estimate
-* Initial Architecture
+## Table of Contents
+- [Requirements Model](#requirements-model)
+  - [Product Users](#product-users)
+  - [Backlog](#backlog)
+  - [Use Case Diagram](#use-case-diagram)
+- [Technology Plan](#technology-plan)
+- [Risk Analysis](#risk-analysis)
+- [Effort Estimate](#effort-estimate)
+  - [Nominal Effort Estimate](#nominal-effort-calculation)
+  - [Effort Estimate](#effort-estimate-1)
+- [Initial Architecture](#initial-architecture)
 
 ## Requirements Model
+### Product Users
 User | Description
 --- | --- 
 Job Applicants | An applicant is a person who uses the extension to apply for jobs.
