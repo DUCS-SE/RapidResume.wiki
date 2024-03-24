@@ -79,7 +79,7 @@ Tech-R-7 | Limited experience with Google Ads and no experience with implementin
 ID | Business Goal | Description
 --- | --- | ---
 Bus-Rev | Generate revenue through advertisements | Non-intrusive advertisements, like banner ads along the bottom of the extension, will be used to generate revenue for DUCS
-Bus-Mkt | Create a market among job applicants for Rapid Resume | Through minimal advertisements, mostly focusing on word of mouth and social media usage, grow a market for Rapid Resume among job applicants of all levels and experience. It should also work across different cultures and countries by having a large number of translations. The actual text of the program is minimal, so few words would actually have to be translated while reaching a drastically larger audience.
+Bus-Mkt | Create a market among job applicants for Rapid Resume | Through minimal advertisements, mostly focusing on word of mouth and social media usage, grow a market for Rapid Resume among job applicants of all levels and experience. It should also work across different cultures and countries by having a large number of translations. The actual text of the program is minimal, so few words would actually have to be translated while reaching a drastically larger audience. The language priority is as follows: English, Spanish, Russian, and Mandarin.
 Bus-Val | Create a tool that job applicants will value in their application process | Create a product that achieves the goal of providing value for its users by increasing efficiency and being user friendly
 Bus-Rep | Improve the reputation of DUCS | Create a valuable tool that will demonstrate commitment to quality in order to improve the reputation of DUCS
 
@@ -103,11 +103,8 @@ Object viewer | Simple | 1 | Screen will be constructed by showing object hierar
 Edit/tag viewer | Medium | 7 | Screen  will be constructed by showing resume with ability to highlight and save as object. Then can organize hierarchy
 **Screens** | | **13** | 
 Choose doc/profile | Simple | 2 | Select doc/profile from user own file system and save to program
-Drop down field options | Hard | 20 | Parse the page content and recognize fields as different categories. Recommend fill categories from resume and objects
-**Smaller widgets** | | **22** | 
-Autofill | Hard | 20 | Parse the page content and recognize fields as different categories. Automatically fill categories from resume and objects
-**Functions** | | **20** | 
-**_Total Object Points_** | | _**55**_ | _**Total object points for the project**_
+**Smaller widgets** | | **2** | 
+**_Total Object Points_** | | _**15**_ | _**Total object points for the project**_
 ## Effort Estimate
 Assumptions
 * Productivity (PROD)
