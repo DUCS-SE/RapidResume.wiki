@@ -113,6 +113,7 @@ Swap doc/profile | Simple | 2 | Switch between previously uploaded doc/profile w
 
 ## Effort Estimate
 Note that effort estimate length is higher than ideal. With the updated model we lowered the scope of the project to make it more manageable for our schedule as students. However, the time expected is likely an overestimate as we have not adjusted for extra hours or time that would be available over summer, nor are we taking into account increased experience and thereby PROD throughout development.
+
 Assumptions
 * Productivity (PROD)
 * * PROD estimate is 7
