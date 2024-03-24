@@ -15,7 +15,7 @@ The System Inception Model provides a high level view of the Rapid Resume Plugin
 - [Initial Architecture](#initial-architecture)
 
 ## Requirements Model
-_Requirements model remain unchanged and is included for completeness._
+_Requirements model remains unchanged and is included for completeness._
 ### Product Users
 User | Description
 --- | --- 
@@ -39,6 +39,7 @@ The following diagram provides a graphical depiction of the ODHkr App requiremen
 ![](assets/rapid_resume_use_case_diagram3.png)
 
 ## Technology Plan
+_Technology plan remains unchanged and is included for completeness._
 Technology | Experience Rating
 --- | --- 
 **_Web Development_**
@@ -63,6 +64,7 @@ Moderate | Have used the technology in more that one class or have used in some 
 Extensive | Have used the technology extensively on a job.
 
 ## Risk Analysis
+_Risk analysis remains unchanged and is included for completeness._
 The Risk analysis that follows is based upon the analysis on the following page. [Risk Analysis Worksheet](https://github.com/DUCS-SE/RapidResume/wiki/Risk-Analysis-Worksheet)
 
 ### Technical Risk Severity
@@ -108,7 +110,9 @@ Choose doc/profile | Simple | 2 | Select doc/profile from user own file system a
 Swap doc/profile | Simple | 2 | Switch between previously uploaded doc/profile with data of previous tags
 **Smaller widgets** | | **4** | 
 **_Total Object Points_** | | _**24**_ | _**Total object points for the project**_
+
 ## Effort Estimate
+Note that effort estimate length is higher than ideal. With the updated model we lowered the scope of the project to make it more manageable for our schedule as students. However, the time expected is likely an overestimate as we have not adjusted for extra hours or time that would be available over summer, nor are we taking into account increased experience and thereby PROD throughout development.
 Assumptions
 * Productivity (PROD)
 * * PROD estimate is 7
