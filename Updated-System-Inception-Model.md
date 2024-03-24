@@ -15,6 +15,7 @@ The System Inception Model provides a high level view of the Rapid Resume Plugin
 - [Initial Architecture](#initial-architecture)
 
 ## Requirements Model
+_Requirements model remain unchanged and is included for completeness._
 ### Product Users
 User | Description
 --- | --- 
@@ -100,25 +101,27 @@ Screen/Report | Complexity | Obj Points | Notes
 --- | --- | --- | ---
 PDF viewer | Medium | 5 | Screen will be constructed by viewing resume with clickable components to copy
 Object viewer | Simple | 1 | Screen will be constructed by showing object hierarchy with clickable leaf nodes to copy
-Edit/tag viewer | Medium | 7 | Screen  will be constructed by showing resume with ability to highlight and save as object. Then can organize hierarchy
-**Screens** | | **13** | 
+Edit viewer | Medium | 8 | Screen will be constructed to allow user to edit content of resume or content of resume objects
+Tag viewer | Medium | 7 | Screen will be constructed to allow user to tag parts of resume to then organize in hierarchy
+**Screens** | | **20** | 
 Choose doc/profile | Simple | 2 | Select doc/profile from user own file system and save to program
-**Smaller widgets** | | **2** | 
-**_Total Object Points_** | | _**15**_ | _**Total object points for the project**_
+Swap doc/profile | Simple | 2 | Switch between previously uploaded doc/profile with data of previous tags
+**Smaller widgets** | | **4** | 
+**_Total Object Points_** | | _**24**_ | _**Total object points for the project**_
 ## Effort Estimate
 Assumptions
 * Productivity (PROD)
 * * PROD estimate is 7
 * * Justification: As we are students and unfamiliar with the process of actually coding a software, we estimate our productivity to be on the lower end as we anticipate increased learning curves in accordance with our experience
-* No code reuse is anticipated so Adjusted Effort = Nominal Effort (NOP) = 55
+* No code reuse is anticipated so Adjusted Effort = Nominal Effort (NOP) = 24
 * Effort estimate in person months (PM)
-* * Effort(PM) = 55/7 = 7.85 person months
+* * Effort(PM) = 24/7 = 3.43 person months
 * Effort in calendar schedule
 * * Max @ 2 hours per week
 * * Taylor @ 5 hours per week
 * * Ben @ 2 hours per week
 * * 36 hours (9*4) per month on the project
-* * 30.5 months - (140 hours per person month * 7.85 person months) / 36 hours per month
+* * 13.3 months = (140 hours per person month * 3.43 person months) / 36 hours per month
 
 ## Initial Architecture
 ![](assets/rapid_resume_initial_architecture.png)
