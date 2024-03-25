@@ -26,7 +26,7 @@ Label | User Story
 --- | --- 
 Upload Resume | As a job applicant, I want to upload my resume so that it is convenient to access when applying for jobs.
 Store Personal Data Safely | As a job applicant, I want to upload my resume to a local location so that my personal information is not taken by a company.
-View Resume | As a job applicant, I want to be able to view all the versions of all of my resumes in the way that works best for me.
+View Resume | As a job applicant, I want to be able to view the extension contents next to the rest of the page content.
 Multiple Resume | As a job applicant, I want to store multiple resume versions so I can easily apply for multiple types of jobs.
 Switch Formats | As a job applicant, I want there to be a couple different ways to format my resume objects so that I can choose a layout that caters to the platform I am applying to.
 Interact Easily | As a job applicant, I want to be able to easily interact with the platform so that I can focus on applying for jobs and not on using an application.
