@@ -9,9 +9,18 @@ Ben, Insert table of contents here
 ### Backlog
 Label | User Story
 --- | ---
+View Resume | As a job applicant, I want to be able to view the extension contents next to the rest of the page content.
 
+### Use Case Model
+Insert image here
 
-## Abuse Cases
+### Actor Details
+User | Description
+--- | --- 
+Job Applicants | An applicant is a person who uses the extension to apply for jobs.
+
+### Abuse Cases
 Label | Abuse case story
 --- | ---
-Upload fake version of extension | As an attacker
+Scrape content and re-upload | As a content scraper, I want to scrape the code that creates Rapid Resume from the released extension then upload my own maliciously modified version masquerading as the proper DUCS extension.
+Developer account hacked | As a hacker I want to login to a developer account and push an update to the extension containing malicious code.
