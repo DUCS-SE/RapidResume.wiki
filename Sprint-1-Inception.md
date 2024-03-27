@@ -23,4 +23,5 @@ Job Applicants | An applicant is a person who uses the extension to apply for jo
 Label | Abuse case story
 --- | ---
 Scrape content and re-upload | As a content scraper, I want to scrape the code that creates Rapid Resume from the released extension then upload my own maliciously modified version masquerading as the proper DUCS extension.
-Developer account hacked | As a hacker I want to login to a developer account and push an update to the extension containing malicious code.
+Developer account hacked | As a hacker I want to break into and log in to a developer account and push an update to the extension containing malicious code.
+Click fraud | As a malicious competitor I may attempt click fraud with the extensions's advertisements as a way to get the company banned from the ad servers.
