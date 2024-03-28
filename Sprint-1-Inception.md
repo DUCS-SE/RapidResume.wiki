@@ -4,10 +4,10 @@ Sprint 1 focuses on creating the basic framework for the extension. By the end o
 
 ## Rapid Resume - Sprint1 Inception Model
 [Requirements](#requirements)<br>
-&nbsp;&nbsp;&nbsp;&nbsp&nbsp&nbsp;&nbsp;&nbsp;[Backlog](#backlog)<br>
-&nbsp;&nbsp;&nbsp;&nbsp&nbsp&nbsp;&nbsp;&nbsp;[Use Case Model](#ucm)<br>
-&nbsp;&nbsp;&nbsp;&nbsp&nbsp&nbsp;&nbsp;&nbsp;[Actor Details](#actorDetails)<br>
-&nbsp;&nbsp;&nbsp;&nbsp&nbsp&nbsp;&nbsp;&nbsp;[Abuse Cases](#abuseDetails)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Backlog](#backlog)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Use Case Model](#ucm)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Actor Details](#actorDetails)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Abuse Cases](#abuseDetails)<br>
 
 ## Requirements
 ### Backlog
