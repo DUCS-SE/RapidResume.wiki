@@ -15,7 +15,7 @@ Label | User Story
 --- | ---
 View Resume | As a job applicant, I want to be able to view the extension contents next to the rest of the page content.
 
-### Use Case Model(#UseCaseModel)
+### Use Case Model(##UseCaseModel)
 Insert image here
 
 ### Actor Details
