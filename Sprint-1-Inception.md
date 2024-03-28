@@ -5,9 +5,9 @@ Sprint 1 focuses on creating the basic framework for the extension. By the end o
 ## Rapid Resume - Sprint1 Inception Model
 [Requirements](#requirements)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Backlog](#backlog)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[UseCaseModel](#ucm)
-
-
+&nbsp;&nbsp;&nbsp;&nbsp;[Use_Case_Model](#ucm)
+&nbsp;&nbsp;&nbsp;&nbsp;[Actor_Details](#actorDetails)
+&nbsp;&nbsp;&nbsp;&nbsp;[Abuse_Details](#abuseDetails)
 
 ## Requirements
 ### Backlog
@@ -17,12 +17,12 @@ View Resume | As a job applicant, I want to be able to view the extension conten
 <a name="ucm"></a>
 ### Use Case Model
 Insert image here
-
+<a name="actorDetails"></a>
 ### Actor Details
 User | Description
 --- | --- 
 Job Applicants | An applicant is a person who uses the extension to apply for jobs.
-
+<a name="abuseDetails"></a>
 ### Abuse Cases
 Label | Abuse case story
 --- | ---
