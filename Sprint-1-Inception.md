@@ -5,7 +5,7 @@ Sprint 1 focuses on creating the basic framework for the extension. By the end o
 ## Rapid Resume - Sprint1 Inception Model
 [Requirements](#requirements)<br>
 [Backlog](#backlog)<br>
-[UseCaseModel](#Use Case Model)
+[UseCaseModel](#ucm)
 
 
 
@@ -14,7 +14,7 @@ Sprint 1 focuses on creating the basic framework for the extension. By the end o
 Label | User Story
 --- | ---
 View Resume | As a job applicant, I want to be able to view the extension contents next to the rest of the page content.
-
+<a name="ucm"></a>
 ### Use Case Model
 Insert image here
 
