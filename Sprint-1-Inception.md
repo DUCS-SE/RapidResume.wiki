@@ -16,7 +16,7 @@ Label | User Story
 View Resume | As a job applicant, I want to be able to view the extension contents next to the rest of the page content.
 <a name="ucm"></a>
 ### Use Case Model
-Insert image here
+![](assets/rapid_resume_sprint_1.png)
 <a name="actorDetails"></a>
 ### Actor Details
 User | Description
