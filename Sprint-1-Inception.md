@@ -32,7 +32,17 @@ Scrape content and re-upload | As a content scraper, I want to scrape the code t
 Developer account hacked | As a hacker I want to break into and log in to a developer account and push an update to the extension containing malicious code.
 Click fraud | As a malicious competitor I may attempt click fraud with the extensions's advertisements as a way to get the company banned from the ad servers.
 
+## Technology Plan
+As the goal of the first sprint is to create a bare bones skeleton to house the rest of the project, there is not a large breadth of required technology. The following technologies will be employed in the sprint.
 Technology | Experience Rating
 --- | --- 
 **_Web Development_**
 HTML/CSS/JavaScript | Extensive
+
+## Risk Analysis
+### Risk Mitigation Plan
+Risk | Mitigation
+--- | ---
+Limited experience developing Chrome Extension | Schedule for and work through online tutorials
+Inadequate testing does not cover requirements | Utilize automated testing tools. Make testing a priority
+Time for developers to work on project due to academic demands | Allocate specific times to meet and work on the project. Delegate work according to team members' skills. Prioritize features to cut them down to an achievable list
