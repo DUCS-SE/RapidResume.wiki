@@ -46,4 +46,7 @@ Risk | Mitigation
 Limited experience developing Chrome Extension | Schedule for and work through online tutorials
 Inadequate testing does not cover requirements | Utilize automated testing tools. Make testing a priority
 Time for developers to work on project due to academic demands | Allocate specific times to meet and work on the project. Delegate work according to team members' skills. Prioritize features to cut them down to an achievable list
+
+## Architecture for Sprint 1
+As the focus of Sprint 1 is to just create the artifact of the extension, there are not yet any extraneous connections.
 ![](assets/rapid_resume_sprint_1_architecture.png)
