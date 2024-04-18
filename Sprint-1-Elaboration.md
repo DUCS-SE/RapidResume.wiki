@@ -45,4 +45,4 @@ After the completion of Sprint 1 the following functionality of the "View Resume
 - The windows within the browser will maintain an appropriate aspect ratio with respect to the current browser dimension.
 
 ### Testing Methodology
-An initial test will be conducted by the product manager to verify that the screen behaves as expected. As stated before following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
+An initial test will be conducted by the product manager to verify that the screen behaves as expected. As stated before, the following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
