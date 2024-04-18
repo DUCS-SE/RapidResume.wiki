@@ -25,5 +25,5 @@ Hand drawn. Will be implemented in Gliffy later before adding to wiki.
 ## Design
 ### Elaboration Class Diagram
 ![](assets/rapid_resume_elaboration_class_diagram.png)
-### Sprint 1 Acceptance Plan
-## Functionality Tested
+## Sprint 1 Acceptance Plan
+### Functionality Tested
