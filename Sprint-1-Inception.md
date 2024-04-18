@@ -19,6 +19,7 @@ Label | User Story
 --- | ---
 View Resume | As a job applicant, I want to be able to view the extension contents next to the rest of the page content.
 
+<a name="storyPointEstimate"></a>
 ## Story Point Estimate
 Using planning poker the team decided on a story point estimate of 8. The team was initially split between 5, 8, and 13. 8 was decided as a good middle ground because after discussing all the needed implementations, we decided implementing it and creating the extension would be more difficult than a five, but with the small amount we would need to implement it wouldn't quite be a 13. Our various experience and the limited scope of the project, although with limited experience towards these technologies in terms of extensions, lead us to conclude a story point estimate of 8.
 
