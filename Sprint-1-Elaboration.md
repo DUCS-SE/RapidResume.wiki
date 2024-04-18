@@ -1,5 +1,9 @@
 # Rapid Resume Sprint 1 Elaboration Model
 Sprint 1 focuses on creating the basic framework for the extension. By the end of the sprint we should have an extension that allows us to split the screen in two pieces and fill the extension with custom content. The size should be variable as dependent on a dragged bar. This page presents the Elaboration Model for the sprint. This page presents the Elaboration Model for the sprint.
+
+
+[User Story](#user)<br>
+
 ## Requirements
 ### Backlog
 Label | User Story
