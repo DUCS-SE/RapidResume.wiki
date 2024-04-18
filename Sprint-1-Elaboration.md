@@ -28,5 +28,5 @@ Hand drawn. Will be implemented in Gliffy later before adding to wiki.
 ## Sprint 1 Acceptance Plan
 ### Functionality Tested
 
-After the completion of Sprint 1 the following functionality of the "view resume on extension" use case will be implemented:
+After the completion of Sprint 1 the following functionality of the "view resume on extension" use case will be implemented:<br>
     -The view of the application will include two separate partitions.
