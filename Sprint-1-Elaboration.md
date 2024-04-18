@@ -27,3 +27,5 @@ Hand drawn. Will be implemented in Gliffy later before adding to wiki.
 ![](assets/rapid_resume_elaboration_class_diagram.png)
 ## Sprint 1 Acceptance Plan
 ### Functionality Tested
+
+After the completion of Sprint 1 the following functionality of the "view resume on extension use case will be implemented"
