@@ -29,4 +29,4 @@ Hand drawn. Will be implemented in Gliffy later before adding to wiki.
 ### Functionality Tested
 
 After the completion of Sprint 1 the following functionality of the "View Resume" use case will be implemented:<br>
-- The view of the application will include two separate partitions.
+- A resizable window within the browser extension will display the resume content on one side and the job application site on the other.
