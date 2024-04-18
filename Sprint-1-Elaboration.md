@@ -30,6 +30,7 @@ Hand drawn. Will be implemented in Gliffy later before adding to wiki.
 
 After the completion of Sprint 1 the following functionality of the "View Resume" use case will be implemented:<br>
 - A resizable window within the browser extension will display the resume content on one side and the job application site on the other.
+- The windows within the browser will maintain an appropriate aspect ratio with respect to the current browser dimension.
 
 ### Testing Methodology
-An initial test will be conducted by the team QA lead to verify that the screen behaves as expected. As stated before following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
+An initial test will be conducted by the product manager to verify that the screen behaves as expected. As stated before following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
