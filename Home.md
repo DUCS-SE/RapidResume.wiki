@@ -7,5 +7,6 @@ Applications for jobs usually have an autofill feature. This feature is prone to
 * [Updated System Inception Model](https://github.com/DUCS-SE/RapidResume/wiki/Updated-System-Inception-Model)
 * Sprint 1
 * * [Sprint 1 Inception](https://github.com/DUCS-SE/RapidResume/wiki/Sprint-1-Inception)
+* * [Sprint 1 Elaboration](https://github.com/DUCS-SE/RapidResume/wiki/Sprint-1-Elaboration)
 
 ## Backlog
