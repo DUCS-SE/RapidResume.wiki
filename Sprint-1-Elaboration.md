@@ -3,6 +3,13 @@ Sprint 1 focuses on creating the basic framework for the extension. By the end o
 
 [Requirements](#requirements)<br>
 [User Story](#user)<br>
+[Use Case Model](#ucm)<br>
+[Actor Details](#actorDetails)<br>
+[Requirement Analysis](#requirement_analysis)<br>
+[Design](#design)<br>
+[Elaboration Class Diagram](#ElabDiag)<br>
+[Acceptance Plan](#aplan)
+
 <a name="requirements"></a>
 ## Requirements
 ### Backlog
@@ -18,17 +25,19 @@ View Resume | As a job applicant, I want to be able to view the extension conten
 User | Description
 --- | --- 
 Job Applicants | An applicant is a person who uses the extension to apply for jobs.
-
+<a name="requirement_analysis"></a>
 ## Requirements Analysis
 View Resume Story
 ***
 For sprint 1 the primary focus is creating a way to view a window that will hold the rest of extension contents. Functionality and more paths will be added in later sprints.
 ***
 Hand drawn. Will be implemented in Gliffy later before adding to wiki.
-
+<a name="design"></a>
 ## Design
+<a name="ElabDiag"></a>
 ### Elaboration Class Diagram
 ![](assets/rapid_resume_elaboration_class_diagram.png)
+<a name="aplan"></a>
 ## Sprint 1 Acceptance Plan
 ### Functionality Tested
 
