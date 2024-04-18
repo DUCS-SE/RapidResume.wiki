@@ -32,3 +32,4 @@ After the completion of Sprint 1 the following functionality of the "View Resume
 - A resizable window within the browser extension will display the resume content on one side and the job application site on the other.
 
 ###Testing Methodology
+An initial test will be conducted by the team QA lead to verify that the screen behaves as expected. As stated before following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
