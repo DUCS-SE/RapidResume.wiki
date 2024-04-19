@@ -44,7 +44,7 @@ Hand drawn. Will be implemented in Gliffy later.
 ### Elaboration Class Diagram
 ![](assets/rapid_resume_elaboration_class_diagram.png)
 <a name="ElabArch"></a>
-###Elaboration Architecture
+### Elaboration Architecture
 ![](assets/rapid_resume_elaboration_architecture.png)
 
 <a name="abuseCase"></a>
