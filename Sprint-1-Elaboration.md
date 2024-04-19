@@ -30,7 +30,8 @@ View Resume Story
 ***
 For sprint 1 the primary focus is creating a way to view a window that will hold the rest of extension contents. Functionality and more paths will be added in later sprints.
 ***
-Hand drawn. Will be implemented in Gliffy later before adding to wiki.
+![](assets/Screenshot_20240419_011826.png)
+Hand drawn. Will be implemented in Gliffy later.
 <a name="design"></a>
 ## Design
 <a name="ElabDiag"></a>
