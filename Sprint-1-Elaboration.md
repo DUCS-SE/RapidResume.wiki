@@ -39,7 +39,6 @@ Hand drawn. Will be implemented in Gliffy later.
 ### Elaboration Class Diagram
 ![](assets/rapid_resume_elaboration_class_diagram.png)
 <a name="aplan"></a>
-## Sprint 1 Acceptance Plan
 
 ## Abuse Cases
 Label | Abuse case story
@@ -53,7 +52,7 @@ Click fraud | As a malicious competitor I may attempt click fraud with the exten
 ### Developer account hacked
 ### Click fraud
 
-## Testing
+## Sprint 1 Acceptance Plan
 ### Functionality Tested
 
 After the completion of Sprint 1 the following functionality of the "View Resume" use case will be implemented:<br>
