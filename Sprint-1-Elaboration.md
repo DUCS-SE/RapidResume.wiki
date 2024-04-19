@@ -53,6 +53,7 @@ Click fraud | As a malicious competitor I may attempt click fraud with the exten
 ### Developer account hacked
 ![](assets/rapid_resume_hack_activity.png)
 ### Click fraud
+![](assets/rapid_resume_ad_activity.png)
 
 ## Sprint 1 Acceptance Plan
 ### Functionality Tested
