@@ -1,16 +1,21 @@
 # Rapid Resume Sprint 1 Elaboration Model
 Sprint 1 focuses on creating the basic framework for the extension. By the end of the sprint we should have an extension that allows us to split the screen in two pieces and fill the extension with custom content. The size should be variable as dependent on a dragged bar. This page presents the Elaboration Model for the sprint. This page presents the Elaboration Model for the sprint.
 
-[Requirements](#requirements)<br>
-[Use Case Model](#ucm)<br>
-[Actor Details](#actorDetails)<br>
-[Requirement Analysis](#requirement_analysis)<br>
-[Design](#design)<br>
-[Elaboration Class Diagram](#ElabDiag)<br>
-[Acceptance Plan](#aplan)
+*[Requirements](#requirements)<br>
+**[Backlog](#backlog)<br>
+**[Use Case Model](#ucm)<br>
+**[Actor Details](#actorDetails)<br>
+*[Requirement Analysis](#requirement_analysis)<br>
+*[Design](#design)<br>
+**[Elaboration Class Diagram](#ElabDiag)<br>
+**[Elaboration Architecture](#ElabArch)<br>
+*[Abuse Cases](#abuseCase)<br>
+*[Abuse Case Analysis](#abuseCaseAnalysis)<br>
+*[Acceptance Plan](#aplan)
 
 <a name="requirements"></a>
 ## Requirements
+<a name="backlog"></a>
 ### Backlog
 Label | User Story
 --- | ---
@@ -38,8 +43,11 @@ Hand drawn. Will be implemented in Gliffy later.
 <a name="ElabDiag"></a>
 ### Elaboration Class Diagram
 ![](assets/rapid_resume_elaboration_class_diagram.png)
-<a name="aplan"></a>
+<a name="ElabArch"></a>
+###Elaboration Architecture
+![](assets/rapid_resume_elaboration_architecture.png)
 
+<a name="abuseCase"></a>
 ## Abuse Cases
 Label | Abuse case story
 --- | ---
@@ -47,6 +55,7 @@ Scrape content and re-upload | As a content scraper, I want to scrape the code t
 Developer account hacked | As a hacker I want to break into and log in to a developer account and push an update to the extension containing malicious code.
 Click fraud | As a malicious competitor I may attempt click fraud with the extensions's advertisements as a way to get the company banned from the ad servers.
 
+<a name="abuseCaseAnalysis"></a>
 ## Abuse Case Analysis
 ### Scrape content and re-upload
 ![](assets/rapid_resume_scraping_activity.png)
@@ -55,6 +64,7 @@ Click fraud | As a malicious competitor I may attempt click fraud with the exten
 ### Click fraud
 ![](assets/rapid_resume_ad_activity.png)
 
+<a name="aplan"></a>
 ## Sprint 1 Acceptance Plan
 ### Functionality Tested
 
