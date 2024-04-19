@@ -53,6 +53,7 @@ Click fraud | As a malicious competitor I may attempt click fraud with the exten
 ### Developer account hacked
 ### Click fraud
 
+## Testing
 ### Functionality Tested
 
 After the completion of Sprint 1 the following functionality of the "View Resume" use case will be implemented:<br>
