@@ -24,6 +24,7 @@ View Resume | As a job applicant, I want to be able to view the extension conten
 User | Description
 --- | --- 
 Job Applicants | An applicant is a person who uses the extension to apply for jobs.
+
 <a name="requirement_analysis"></a>
 ## Requirements Analysis
 View Resume Story
@@ -39,6 +40,19 @@ Hand drawn. Will be implemented in Gliffy later.
 ![](assets/rapid_resume_elaboration_class_diagram.png)
 <a name="aplan"></a>
 ## Sprint 1 Acceptance Plan
+
+## Abuse Cases
+Label | Abuse case story
+--- | ---
+Scrape content and re-upload | As a content scraper, I want to scrape the code that creates Rapid Resume from the released extension then upload my own maliciously modified version masquerading as the proper DUCS extension.
+Developer account hacked | As a hacker I want to break into and log in to a developer account and push an update to the extension containing malicious code.
+Click fraud | As a malicious competitor I may attempt click fraud with the extensions's advertisements as a way to get the company banned from the ad servers.
+
+## Abuse Case Analysis
+### Scrape content and re-upload
+### Developer account hacked
+### Click fraud
+
 ### Functionality Tested
 
 After the completion of Sprint 1 the following functionality of the "View Resume" use case will be implemented:<br>
@@ -46,4 +60,4 @@ After the completion of Sprint 1 the following functionality of the "View Resume
 - The windows within the browser will maintain an appropriate aspect ratio with respect to the current browser dimension.
 
 ### Testing Methodology
-An initial test will be conducted by the product manager to verify that the screen behaves as expected. As stated before, the following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
+An initial test will be conducted by the product manager to verify that the screen behaves as expected. Expected behavior is the page opening and closing upon clicking the extension button and resizing function working when dragging the bar. As stated before, the following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
