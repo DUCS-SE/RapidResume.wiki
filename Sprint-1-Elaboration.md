@@ -49,7 +49,9 @@ Click fraud | As a malicious competitor I may attempt click fraud with the exten
 
 ## Abuse Case Analysis
 ### Scrape content and re-upload
+![](assets/rapid_resume_scraping_activity.png)
 ### Developer account hacked
+![](assets/rapid_resume_hack_activity.png)
 ### Click fraud
 
 ## Sprint 1 Acceptance Plan
