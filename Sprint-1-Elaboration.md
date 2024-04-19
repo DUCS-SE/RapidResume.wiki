@@ -1,17 +1,17 @@
 # Rapid Resume Sprint 1 Elaboration Model
 Sprint 1 focuses on creating the basic framework for the extension. By the end of the sprint we should have an extension that allows us to split the screen in two pieces and fill the extension with custom content. The size should be variable as dependent on a dragged bar. This page presents the Elaboration Model for the sprint. This page presents the Elaboration Model for the sprint.
 
-*[Requirements](#requirements)<br>
-**[Backlog](#backlog)<br>
-**[Use Case Model](#ucm)<br>
-**[Actor Details](#actorDetails)<br>
-*[Requirement Analysis](#requirement_analysis)<br>
-*[Design](#design)<br>
-**[Elaboration Class Diagram](#ElabDiag)<br>
-**[Elaboration Architecture](#ElabArch)<br>
-*[Abuse Cases](#abuseCase)<br>
-*[Abuse Case Analysis](#abuseCaseAnalysis)<br>
-*[Acceptance Plan](#aplan)
+* [Requirements](#requirements)<br>
+* * [Backlog](#backlog)<br>
+* * [Use Case Model](#ucm)<br>
+* * [Actor Details](#actorDetails)<br>
+* [Requirement Analysis](#requirement_analysis)<br>
+* [Design](#design)<br>
+* * [Elaboration Class Diagram](#ElabDiag)<br>
+* * [Elaboration Architecture](#ElabArch)<br>
+* [Abuse Cases](#abuseCase)<br>
+* [Abuse Case Analysis](#abuseCaseAnalysis)<br>
+* [Acceptance Plan](#aplan)
 
 <a name="requirements"></a>
 ## Requirements
