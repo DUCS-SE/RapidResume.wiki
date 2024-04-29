@@ -39,7 +39,7 @@ HERE!!!
 ### Development Model
 HERE!!!
 ### UI
-HERE!!!
+![](assets/rapid_resume_UI_design.png)
 ### Database Model
 HERE!!!
 ### Sprint 1 Architecture
