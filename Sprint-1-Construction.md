@@ -15,7 +15,7 @@ Sprint 1 focuses on creating the basic framework for the extension. By the end o
 * * [Database Model](#DB)<br>
 * * [Sprint 1 Architecture](#S1A)<br>
 * [Implementation](#IMPLEM)<br>
-* [Testig](#test)<br>
+* [Testing](#test)<br>
 * [Acceptance Plan](#aplan)
 
 <a name="requirements"></a>
@@ -37,7 +37,7 @@ Job Applicants | An applicant is a person who uses the extension to apply for jo
 
 ## Analysis
 ### Sequence Diagram
-HERE!!!
+![](assets/rapid_resume_sequence_diagram.png)
 ### Action Diagram
 Scrape content and re-upload
 
