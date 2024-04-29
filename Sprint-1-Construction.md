@@ -16,7 +16,11 @@ Sprint 1 focuses on creating the basic framework for the extension. By the end o
 * * [Sprint 1 Architecture](#S1A)<br>
 * [Implementation](#IMPLEM)<br>
 * [Testing](#test)<br>
-* [Acceptance Plan](#aplan)
+* * [Acceptance Plan](#AP)<br>
+* * [Unit Testing Guidelines](#UTG)<br>
+* * [Integration Plan](#IP)<br>
+* * [Security Test Plan](#STP)<br>
+
 
 <a name="requirements"></a>
 ## Requirements
@@ -34,10 +38,12 @@ View Resume | As a job applicant, I want to be able to view the extension conten
 User | Description
 --- | --- 
 Job Applicants | An applicant is a person who uses the extension to apply for jobs.
-
+<a name="analysis"></a>
 ## Analysis
+<a name="SD"></a>
 ### Sequence Diagram
 ![](assets/rapid_resume_sequence_diagram.png)
+<a name="AD"></a>
 ### Action Diagram
 Scrape content and re-upload
 
@@ -50,23 +56,29 @@ Developer account hacked
 Click fraud
 
 ![](assets/rapid_resume_ad_activity.png)
-
+<a name="design"></a>
 ## Design
+<a name="ClassDiagram"></a>
 ### Class Diagram
 HERE!!!
+<a name="DevelopmentModel"></a>
 ### Development Model
 HERE!!!
+<a name="UI"></a>
 ### UI
 ![](assets/rapid_resume_UI_design.png)
+<a name="DB"></a>
 ### Database Model
 HERE!!!
+<a name="S1A"></a>
 ### Sprint 1 Architecture
 HERE!!!
-
+<a name="IMPLEM"></a>
 ## Implementation
 HERE!!!
-
+<a name="test"></a>
 ## Testing
+<a name="AP"></a>
 ### Acceptance Plan
 Functionality Tested
 After the completion of Sprint 1 the following functionality of the "View Resume" use case will be implemented:<br>
@@ -74,9 +86,12 @@ After the completion of Sprint 1 the following functionality of the "View Resume
 - The windows within the browser will maintain an appropriate aspect ratio with respect to the current browser dimension.
 Testing Methodology
 An initial test will be conducted by the product manager to verify that the screen behaves as expected. Expected behavior is the page opening and closing upon clicking the extension button and resizing function working when dragging the bar. As stated before, the following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
+<a name="UTG"></a>
 ### Unit Testing Guidelines
 HERE!!!
+<a name="IP"></a>
 ### Integration Plan
 HERE!!!
+<a name="STP"></a>
 ### Security Test Plan
 HERE!!!
