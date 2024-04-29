@@ -72,7 +72,8 @@ HERE!!!
 We determined that designing a database would introduce unnecessary scope to the project. Instead it will use a json object matched to a pdf. In the json object is an array with two pieces, the first with all the values for the different objects and what is copied. The second is all the coordinates for the object as mapped to the pdf in order to track location presses. The name of the pdf matches the json file name so that they are easily linked to one another.
 
 
-`[
+`
+[
     
     {
 
