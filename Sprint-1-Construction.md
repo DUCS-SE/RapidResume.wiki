@@ -16,3 +16,13 @@ View Resume | As a job applicant, I want to be able to view the extension conten
 User | Description
 --- | --- 
 Job Applicants | An applicant is a person who uses the extension to apply for jobs.
+
+## Sprint 1 Acceptance Plan
+### Functionality Tested
+
+After the completion of Sprint 1 the following functionality of the "View Resume" use case will be implemented:<br>
+- A resizable window within the browser extension will display the resume content on one side and the job application site on the other.
+- The windows within the browser will maintain an appropriate aspect ratio with respect to the current browser dimension.
+
+### Testing Methodology
+An initial test will be conducted by the product manager to verify that the screen behaves as expected. Expected behavior is the page opening and closing upon clicking the extension button and resizing function working when dragging the bar. As stated before, the following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
