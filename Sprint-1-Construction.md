@@ -22,10 +22,15 @@ Job Applicants | An applicant is a person who uses the extension to apply for jo
 HERE!!!
 ### Action Diagram
 Scrape content and re-upload
+
 ![](assets/rapid_resume_scraping_activity.png)
+
 Developer account hacked
+
 ![](assets/rapid_resume_hack_activity.png)
+
 Click fraud
+
 ![](assets/rapid_resume_ad_activity.png)
 
 ## Design
