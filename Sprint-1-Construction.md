@@ -38,6 +38,7 @@ View Resume | As a job applicant, I want to be able to view the extension conten
 User | Description
 --- | --- 
 Job Applicants | An applicant is a person who uses the extension to apply for jobs.
+
 <a name="analysis"></a>
 ## Analysis
 <a name="SD"></a>
