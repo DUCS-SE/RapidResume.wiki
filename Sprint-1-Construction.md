@@ -69,7 +69,37 @@ HERE!!!
 ![](assets/rapid_resume_UI_design.png)
 <a name="DB"></a>
 ### Database Model
-HERE!!!
+We determined that designing a database would introduce unnecessary scope to the project. Instead it will use a json object matched to a pdf. In the json object is an array with two pieces, the first with all the values for the different objects and what is copied. The second is all the coordinates for the object as mapped to the pdf in order to track location presses.
+[
+    {
+        "first_name":"Taylor",
+        "last_name":"Sloan",
+        "work_experience": [
+            {
+                "job1":"Quick Trip",
+                "job1_title":"Cashier"
+            },
+            {
+                "job2":"Walmart",
+                "job2_title":"Cashier"
+            }
+        ]
+    },
+    {
+        "first_name":"((50,120),(80,150))",
+        "last_name":"((50,150),(80,180))",
+        "work_experience": [
+            {
+                "job1":"((30,180),(80,210))",
+                "job1_title":"((30,210),(80,240))"
+            },
+            {
+                "job2":"((30,270),(80,300))",
+                "job2_title":"((30,300),(80,330))"
+            }
+        ]
+    }
+]
 <a name="S1A"></a>
 ### Sprint 1 Architecture
 HERE!!!
