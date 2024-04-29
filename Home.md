@@ -8,5 +8,6 @@ Applications for jobs usually have an autofill feature. This feature is prone to
 * Sprint 1
 * * [Sprint 1 Inception](https://github.com/DUCS-SE/RapidResume/wiki/Sprint-1-Inception)
 * * [Sprint 1 Elaboration](https://github.com/DUCS-SE/RapidResume/wiki/Sprint-1-Elaboration)
+* * [Sprint 1 Construction](https://github.com/DUCS-SE/RapidResume/wiki/Sprint-1-Construction)
 
 ## Backlog
