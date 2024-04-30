@@ -64,7 +64,7 @@ Click fraud
 ![](assets/rapid_resume_class_diagram.png)
 <a name="DevelopmentModel"></a>
 ### Development Model
-HERE!!!
+![](assets/rapid_resume_development_model.png)
 <a name="UI"></a>
 ### UI
 ![](assets/rapid_resume_UI_design.png)
