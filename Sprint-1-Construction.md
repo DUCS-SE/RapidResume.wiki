@@ -138,7 +138,8 @@ We determined that designing a database would introduce unnecessary scope to the
 HERE!!!
 <a name="IMPLEM"></a>
 ## Implementation
-HERE!!!
+The Rapid Resume team will implement this sprint using javascript. Data will be saved to the user's local 
+storage as a json object. Future sprints will focus on applying the json data where appropriate. 
 <a name="test"></a>
 ## Testing
 <a name="AP"></a>
@@ -154,8 +155,7 @@ An initial test will be conducted by the product manager to verify that the scre
 HERE!!!
 <a name="IP"></a>
 ### Integration Plan
-The Rapid Resume team will implement this sprint using javascript. Data will be saved to the user's local 
-storage as a json object. Future sprints will focus on applying the json data where appropriate. 
+HERE!!!
 
 
 <a name="STP"></a>
