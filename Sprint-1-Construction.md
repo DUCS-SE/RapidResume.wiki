@@ -64,7 +64,7 @@ Click fraud
 ![](assets/rapid_resume_class_diagram.png)
 <a name="DevelopmentModel"></a>
 ### Development Model
-![](assets/rapid_resume_development_model.png)
+![](assets/rapid_resume_development_model.pn)
 <a name="UI"></a>
 ### UI
 ![](assets/rapid_resume_UI_design.png)
@@ -135,7 +135,7 @@ We determined that designing a database would introduce unnecessary scope to the
 ]`
 <a name="S1A"></a>
 ### Sprint 1 Architecture
-HERE!!!
+![](assets/rapid_resume_construction_architecture.png)
 <a name="IMPLEM"></a>
 ## Implementation
 This sprint will be implemented through HTML/CSS/JavaScript. We will build extensions for the chrome browser with those languages and run some basic tests to ensure split screen is implementing in the way we desire it to. Plain HTML/CSS/JavaScript should be able to achieve this without the need for any extraneous packages.
@@ -151,21 +151,13 @@ Testing Methodology
 An initial test will be conducted by the product manager to verify that the screen behaves as expected. Expected behavior is the page opening and closing upon clicking the extension button and resizing function working when dragging the bar. As stated before, the following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
 <a name="UTG"></a>
 ### Unit Testing Guidelines
-
-- Scope of testing will focus on single atomic units of code such as a function or method.
-- Test coverage will aim to cover large amounts of scenarios and will be analyzed in order to test specific edge cases.
-- Test names will clearly indicate the purpose and functionality being tested.
+Testing guidelines will be focusing on largely UI and functionality. The primary purpose of Rapid Resume is ease of use, so user testing will be a focus with the project. However, user testing will be more of a focus in future sprints. For Sprint 1, the testing will include using the extension across multiple devices and OS's and ensuring the split screen view works.
 <a name="IP"></a>
 ### Integration Plan
 - Ensure all components, modules, and external services and libraries necessary for sprint.
 - Ensure proper repositories for test results are accessible to the appropriate team members.
-- Development team will produce a product that works for a standard windows chrome browsers initially. 
-- Testing on different OS's will happen after the sprint's initial prototype is constructed. 
-
-
+- Development team will produce a product that works for standard Chrome browsers initially. Functionality is required for all major OS's.
+- Future testing will expand to other Chromium based browsers and Firefox.
 <a name="STP"></a>
 ### Security Test Plan
-- Review the permissions requested by the extension and ensure that they are necessary for its functionality.
-- Verify that the extension does not access sensitive user information without explicit consent.
-- Test for potential privacy leaks, such as tracking user activities without permission.
-- Ensure that our product cannot be imitated by malicious developers by obfuscating our code. 
+As the extension is run almost entirely on a user's local computer without communication with outside networks security is a lesser concern than some other projects. With pretty much everything being client side there are fewer vulnerabilities. As a result the main vulnerabilities are click fraud, stolen developer credentials, and scraped code. To test the security of our program we will implement and test a function that reduces the amount of times a user can trigger an api call for the ad server, hopefully reducing the likelihood of someone exploiting it for click fraud. Additionally we want to make sure our API won't make the program vulnerable the other way around if Google were to be hacked or engage in ilicit actions. To do this we will connect to an example server we control and pentest our program through that controlled server. We will regularly check developer credentials to ensure they are secure, require 2FA, and regularly update passwords. This will be tested and enforced. As a way to ensure our code cannot be unknowingly manipulated or scraped we will ensure to obfuscate our code.
