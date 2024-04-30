@@ -61,7 +61,7 @@ Click fraud
 ## Design
 <a name="ClassDiagram"></a>
 ### Class Diagram
-HERE!!!
+![](assets/rapid_resume_class_diagram.png)
 <a name="DevelopmentModel"></a>
 ### Development Model
 HERE!!!
