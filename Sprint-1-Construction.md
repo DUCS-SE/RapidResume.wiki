@@ -138,8 +138,7 @@ We determined that designing a database would introduce unnecessary scope to the
 HERE!!!
 <a name="IMPLEM"></a>
 ## Implementation
-The Rapid Resume team will implement this sprint using javascript. Data will be saved to the user's local 
-storage as a json object. Future sprints will focus on applying the json data where appropriate. 
+This sprint will be implemented through HTML/CSS/JavaScript. We will build extensions for the chrome browser with those languages and run some basic tests to ensure split screen is implementing in the way we desire it to. Plain HTML/CSS/JavaScript should be able to achieve this without the need for any extraneous packages.
 <a name="test"></a>
 ## Testing
 <a name="AP"></a>
