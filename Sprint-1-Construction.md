@@ -157,7 +157,10 @@ An initial test will be conducted by the product manager to verify that the scre
 - Test names will clearly indicate the purpose and functionality being tested.
 <a name="IP"></a>
 ### Integration Plan
-HERE!!!
+- Ensure all components, modules, and external services and libraries necessary for sprint.
+- Ensure proper repositories for test results are accessible to the appropriate team members.
+- Development team will produce a product that works for a standard windows chrome browsers initially. 
+- Testing on different OS's will happen after the sprint's initial prototype is constructed. 
 
 
 <a name="STP"></a>
