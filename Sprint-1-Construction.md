@@ -151,7 +151,10 @@ Testing Methodology
 An initial test will be conducted by the product manager to verify that the screen behaves as expected. Expected behavior is the page opening and closing upon clicking the extension button and resizing function working when dragging the bar. As stated before, the following sprints will implement more detail. As this sprint will be the scaffolding for the user interface, we will ensure that the screen maintains the proper ratio despite the dimensions.
 <a name="UTG"></a>
 ### Unit Testing Guidelines
-HERE!!!
+
+- Scope of testing will focus on single atomic units of code such as a function or method
+- Test coverage will aim to cover large amounts of scenarios and will be analyzed in order to test specific edge cases.
+- Test names will clearly indicate the purpose and functionality being tested.
 <a name="IP"></a>
 ### Integration Plan
 HERE!!!
