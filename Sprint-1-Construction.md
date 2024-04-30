@@ -152,7 +152,7 @@ An initial test will be conducted by the product manager to verify that the scre
 <a name="UTG"></a>
 ### Unit Testing Guidelines
 
-- Scope of testing will focus on single atomic units of code such as a function or method
+- Scope of testing will focus on single atomic units of code such as a function or method.
 - Test coverage will aim to cover large amounts of scenarios and will be analyzed in order to test specific edge cases.
 - Test names will clearly indicate the purpose and functionality being tested.
 <a name="IP"></a>
