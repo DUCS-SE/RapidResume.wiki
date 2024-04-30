@@ -154,7 +154,10 @@ An initial test will be conducted by the product manager to verify that the scre
 HERE!!!
 <a name="IP"></a>
 ### Integration Plan
-HERE!!!
+The rapidResume team will implement this sprint using javascript. Data will be saved to the user's local 
+storage as a json object. Future sprints will focus on applying the json data where appropriate. 
+
+
 <a name="STP"></a>
 ### Security Test Plan
 HERE!!!
