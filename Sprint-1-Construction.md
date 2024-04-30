@@ -159,4 +159,7 @@ HERE!!!
 
 <a name="STP"></a>
 ### Security Test Plan
-HERE!!!
+Review the permissions requested by the extension and ensure that they are necessary for its functionality.
+Verify that the extension does not access sensitive user information without explicit consent.
+Test for potential privacy leaks, such as tracking user activities without permission.
+Ensure that our product cannot be imitated by malicious developers by obfuscating our code. 
